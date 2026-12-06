@@ -11,4 +11,4 @@ extractposition=$(expr $filesize - $offset)
 echo offset: $offset
 echo filesize: $filesize
 echo extractposition=$extractposition
-dd if="$1" skip=1 bs=$extractposition of="$(basename -s .jpg $1).mp4"
+dd if="$1" skip=1 bs=$extractposition of="$(basename -s .jpg "$1").mp4"
