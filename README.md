@@ -59,7 +59,7 @@ make install PREFIX=/usr DESTDIR=/tmp/stage   # staged, for packaging
 
 * Debian: `devjam-tools` in the apt repository
   <https://dev-jam.github.io/debian/>. Its packaging lives in
-  <https://github.com/dev-jam/debian-packages/tree/main/devjam-tools>.
+  <https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-tools>.
 
 ## License
 
